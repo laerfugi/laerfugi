@@ -1,5 +1,13 @@
 ## 👋 Hi there, I'm Ralph!
 
+### 🛠️ Tech Stack & Tools
+- **Languages:** Python, JavaScript, TypeScript, HTML/CSS, Java, C#
+- **Frontend Development:** JSX, TypeScript, React, React Native, Expo, Bootstrap
+- **Backend & APIs:** Node.js, Express.js, REST APIs, JWT Authentication
+- **Databases:** PostgreSQL, SQLite
+- **Cloud & Infrastructure:** AWS EC2, AWS RDS, Docker, Vercel
+- **Development Tools:** Git, VS Code, NPM
+- **Game Development:** Unity
 <!--
 **laerfugi/laerfugi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
